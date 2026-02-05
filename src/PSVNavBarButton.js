@@ -8,7 +8,7 @@
 
 var PSVNavBarButton = function(psv, type, style) {
     /**
-     * Attaches an event handler function to an elemnt.
+     * Attaches an event handler function to an element.
      * @private
      * @param {HTMLElement} elt - The element
      * @param {string} evt - The event name

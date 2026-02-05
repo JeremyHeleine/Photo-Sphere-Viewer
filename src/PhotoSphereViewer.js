@@ -49,7 +49,7 @@
  * @param {number} [args.pano_size.cropped_height=null] - The cropped panorama height (the image height if `null`)
  * @param {number} [args.pano_size.cropped_x=null] - The cropped panorama horizontal offset relative to the full width (middle if `null`)
  * @param {number} [args.pano_size.cropped_y=null] - The cropped panorama vertical offset relative to the full height (middle if `null`)
- * @param {object} [args.captured_view=null] - The real captured view, compared to the theoritical 360°×180° possible view
+ * @param {object} [args.captured_view=null] - The real captured view, compared to the theoretical 360°×180° possible view
  * @param {number} [args.captured_view.horizontal_fov=360] - The horizontal captured field of view in degrees (default to 360°)
  * @param {number} [args.captured_view.vertical_fov=180] - The vertical captured field of view in degrees (default to 180°)
  * @param {object} [args.default_position] - Defines the default position (the first point seen by the user)
@@ -1538,7 +1538,7 @@ var PhotoSphereViewer = function(args) {
 		if (angle_unit == 'deg')
 			angle_value *= Math.PI / 180;
 
-		// Radians by default, we don't have anyting to do
+		// Radians by default, we don't have anything to do
 		return getAngleMeasure(angle_value);
 	};
 
